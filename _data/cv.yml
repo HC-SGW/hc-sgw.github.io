@@ -70,7 +70,7 @@ cv:
   service:
     - role: Outreach Mentor
       organization: Rice Catalyst Eureka Outreach Program
-      date: November 2024–September 2026
+      date: November 2024–May 2026
       summary: Mentored a Houston-area high-school student on research design, literature reviews, technical writing, and presentations; advised submissions to the Rice Eureka research journal.
   projects:
     - title: NeuralSeed Real-Time Guitar Pedal
