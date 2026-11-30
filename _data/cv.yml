@@ -27,7 +27,7 @@ cv:
       advisor: Prof. César A. Uribe
       date: May 2026–present
       highlights:
-        - Developing an occupation translator that ranks candidate occupations by exact optimal transport between embedded task statements and returns inspectable task correspondences.
+        - 'Developing an occupation translator that ranks candidate occupations by exact optimal transport between embedded task statements and returns inspectable task correspondences. <a href="https://mrhoggboss.github.io/occupation-translator/">Project page</a>'
         - Built an extraction and embedding pipeline for O*NET, ESCO, ISCO-08, and Brazil's CBO to study occupation splits, merges, task reorganization, and ambiguous matches.
   publications:
     - title: Prior-Informed Flow Matching for Graph Reconstruction
