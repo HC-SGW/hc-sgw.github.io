@@ -41,6 +41,6 @@ The following project is unpublished. A summary is available on the [Research pa
 
 Ranking candidate occupations by exact optimal transport between task statements, with the transport plan as an inspectable task correspondence.
 
-[Read about Occupation Translator →]({{ '/research/#occupation-translator' | relative_url }})
+[Project page](https://mrhoggboss.github.io/occupation-translator/) · [Read about Occupation Translator →]({{ '/research/#occupation-translator' | relative_url }})
 
 <script defer src="{{ '/assets/js/publication-controls.js' | relative_url | bust_file_cache }}"></script>

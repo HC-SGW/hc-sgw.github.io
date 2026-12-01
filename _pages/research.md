@@ -36,6 +36,7 @@ Working with Dr. Nicolas Zilberstein and Prof. Santiago Segarra, I developed the
 
 <nav class="paper-actions" aria-label="PIFM links">
   <a href="https://openreview.net/forum?id=9sEWrLXGPp">Paper</a>
+  <a href="https://hc-sgw.github.io/pifm-page/">Project page</a>
   <a href="https://openreview.net/pdf?id=9sEWrLXGPp">PDF</a>
   <a href="https://arxiv.org/abs/2601.22107">arXiv</a>
   <a href="https://github.com/HC-SGW/PIFM">Code</a>
@@ -90,3 +91,7 @@ On the O\*NET 2017-to-2024 revision, every listed successor ranks within the top
 <summary>Read the abstract</summary>
 <p>Occupational crosswalks map codes across revisions and countries without showing which tasks support a pairing. Our translator ranks candidate occupations by exact optimal transport between embedded task statements. The transport plan behind that ranking is also an inspectable correspondence that moves the full weight of every statement on both sides and needs no choice of how much weight to keep. On the Occupational Information Network (O*NET) 2017-to-2024 revision, every listed successor ranks within five for all 959 evaluated sources. The sole listed successor ranks first for 935 of the 943 sources with one, and each of the 16 sources with several has one first. Word matching does as well where statements persist verbatim. On independently written texts of the International Standard Classification of Occupations (ISCO-08) and European Skills, Competences, Qualifications and Occupations (ESCO), embedding methods place more listed targets first than word matching. Clustering statements lowers measured agreement, on the O*NET revision mostly because cluster centroids replace them. Plans favor statement pairs that share O*NET records, although on English text a word-based transport control largely reproduces this result. Partial and unbalanced transport can improve on the translator but stay below MaxSim, which averages each statement's best cosine match, on ESCO and on Brazil's titles and synonyms. On Brazil's classification, with an embedding configuration chosen on the evaluated sources, MaxSim places more listed targets first than the translator on every input under strict scoring.</p>
 </details>
+
+<nav class="paper-actions" aria-label="Occupation Translator links">
+  <a href="https://mrhoggboss.github.io/occupation-translator/">Project page</a>
+</nav>

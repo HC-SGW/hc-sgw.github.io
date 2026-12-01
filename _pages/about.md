@@ -38,6 +38,7 @@ I work with [Prof. Santiago Segarra](https://scholar.google.com/citations?user=O
   <p class="publication-venue">Transactions on Machine Learning Research (TMLR), 2026</p>
   <nav class="publication-links" aria-label="Featured publication links">
     <a href="https://openreview.net/forum?id=9sEWrLXGPp">Paper</a>
+    <a href="https://hc-sgw.github.io/pifm-page/">Project page</a>
     <a href="https://github.com/HC-SGW/PIFM">Code</a>
     <a href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
   </nav>
