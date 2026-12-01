@@ -19,9 +19,11 @@ nav: false
   </figure>
 </div>
 
-Our client runs an outdoor vehicle storage lot. Fixed cameras watch it, but a fixed camera sees only what is in front of it and cannot go and look when something seems wrong. At night, nobody is on site to check.
+Our client runs an outdoor vehicle storage lot in the Houston area. The lot has surveillance cameras, but thunderstorms and heavy rain there can knock out the power, and the cameras go down with it. At night, nobody is on site to check.
 
-Cerberus is a small four-wheeled rover meant to patrol the lot on its own at night. When it notices a person, it alerts the operator with a short video clip. The operator can then take control and drive it from a phone or laptop. To keep itself powered, the rover returns to a dock that swaps its battery.
+**What the owner wants:** something more dependable, which keeps working when the power is out, moves around the lot, and sends an alert the moment it sees someone.
+
+Cerberus is a small four-wheeled rover meant to patrol the lot on its own at night. It runs on its own battery and carries a backup battery for its computer, so a power cut at the lot does not switch it off. When it notices a person, it alerts the operator with a short video clip. The operator can then take control and drive it from a phone or laptop. To keep itself powered, the rover returns to a dock that swaps its battery.
 
 {% include cerberus-story.liquid %}
 
@@ -36,8 +38,8 @@ Cerberus is a small four-wheeled rover meant to patrol the lot on its own at nig
 
 I work on the software that runs on the rover's computer outside navigation, and on the computer's backup power.
 
-- **Person detection.** Integrated a YOLO person detector as a TensorRT engine on a Jetson Orin Nano (10 frames per second, three-frame confirmation). On replayed rover footage from an office, it caught 28 of 29 person appearances with no false alarms in 12 empty minutes.
-- **Detector benchmark.** Benchmarked RF-DETR against the live detector on the same footage, with labels from the agreement of two larger models. It kept a confirmed box on 90% of frames with a labeled person, against 82%, at about twice the compute.
+- **Person detection.** Integrated a YOLO person detector as a TensorRT engine on a Jetson Orin Nano (10 frames per second, three-frame confirmation). On replayed rover footage from an office, it caught 28 of 29 person appearances, with a median of 0.3 s to the first confirmed box.
+- **Detector benchmark.** Benchmarked RF-DETR against the live detector on the same footage, with labels from the agreement of two larger models. It kept a confirmed box on 86% of frames with a labeled person, against 82%, at about 1.6 times the inference time.
 - **Operator dashboard.** Developed the operator web dashboard (live video, event clips, manual driving), cutting live-feed delay from about 6 s to 1.1 s.
 - **Backup power.** Brought up a backup power supply that ran the onboard computer from its backup battery in a bench test.
 

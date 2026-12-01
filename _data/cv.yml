@@ -78,7 +78,7 @@ cv:
       summary: Mentored a Houston-area high-school student on research design, literature reviews, technical writing, and presentations; advised submissions to the Rice Eureka research journal.
   projects:
     - title: "Cerberus Security: Autonomous Patrol Rover"
-      date: 2026–present
+      date: September 2026–present
       url: /projects/cerberus/
       summary: Senior capstone, team of seven. Integrated a YOLO person detector as a TensorRT engine on a Jetson Orin Nano, benchmarked RF-DETR against it on replayed rover footage, developed the operator web dashboard with live video and manual driving, and brought up a backup power supply for the onboard computer.
     - title: NeuralSeed Real-Time Guitar Pedal
