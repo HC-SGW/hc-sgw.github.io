@@ -34,12 +34,15 @@ cv:
       authors: Harvey Chen, Nicolas Zilberstein, and Santiago Segarra
       venue: Transactions on Machine Learning Research (TMLR), 2026
       url: https://openreview.net/forum?id=9sEWrLXGPp
-      project: https://hc-sgw.github.io/pifm-page/
       code: https://github.com/HC-SGW/PIFM
+      summary: /research/#pifm
+      website: pifm
     - title: Feasible Flow Matching for Graph Reconstruction via Within-Sampling Primal-Dual Guidance
       authors: Harvey Chen, Nicolas Zilberstein, Santiago Paternain, and Santiago Segarra
       venue: arXiv preprint arXiv:2609.32980
       url: https://arxiv.org/abs/2609.32980
+      summary: /research/#cpd-pifm
+      website: cpd-pifm
   presentations:
     - title: Prior-Informed Flow Matching for Graph Reconstruction
       event: Gulf Coast Undergraduate Research Symposium (GCURS), Rice University
@@ -74,6 +77,10 @@ cv:
       date: November 2024–May 2026
       summary: Mentored a Houston-area high-school student on research design, literature reviews, technical writing, and presentations; advised submissions to the Rice Eureka research journal.
   projects:
+    - title: "Cerberus Security: Autonomous Patrol Rover"
+      date: 2026–present
+      url: /projects/cerberus/
+      summary: Senior capstone, team of seven. Integrated a YOLO person detector as a TensorRT engine on a Jetson Orin Nano, benchmarked RF-DETR against it on replayed rover footage, developed the operator web dashboard with live video and manual driving, and brought up a backup power supply for the onboard computer.
     - title: NeuralSeed Real-Time Guitar Pedal
       date: Spring 2026
       url: https://github.com/TonyTheBaloney/ELEC327_FinalProject

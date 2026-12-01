@@ -63,7 +63,8 @@ nav_order: 3
         <h3><a href="{{ entry.url }}">{{ entry.title }}</a></h3>
         <p>{{ entry.authors }}</p>
         <p class="cv-affiliation">{{ entry.venue }}</p>
-        <nav class="publication-links" aria-label="Publication links"><a href="{{ entry.url }}">Paper</a>{% if entry.project %}<a href="{{ entry.project }}">Project page</a>{% endif %}{% if entry.code %}<a href="{{ entry.code }}">Code</a>{% endif %}<a href="{{ '/publications/' | relative_url }}">All publications</a></nav>
+        {% assign website_url = site.data.websites[entry.website] | strip %}
+        <nav class="publication-links" aria-label="Publication links"><a href="{{ entry.url }}">Paper</a>{% if website_url != '' %}<a href="{{ website_url }}">Website</a>{% endif %}{% if entry.code %}<a href="{{ entry.code }}">Code</a>{% endif %}{% if entry.summary %}<a href="{{ entry.summary | relative_url }}">Summary <span aria-hidden="true">→</span></a>{% endif %}</nav>
       </div>
       {% endfor %}
       {% for entry in cv.presentations %}

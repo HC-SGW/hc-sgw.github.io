@@ -14,9 +14,9 @@ My research interests center on generative modeling, particularly flow matching 
 <nav class="research-overview" aria-label="Papers on this page">
   <p class="research-count"><strong>{{ publication_count }}</strong> {% if publication_count == '1' %}publication{% else %}publications{% endif %} · <strong>1</strong> preprint · <strong>1</strong> paper in preparation</p>
   <ul class="jump-links">
-    <li><a href="#pifm">PIFM</a></li>
-    <li><a href="#cpd-pifm">CPD-PIFM</a></li>
-    <li><a href="#occupation-translator">Occupation Translator</a></li>
+    <li><a href="#pifm">PIFM <span class="link-note">· TMLR 2026</span></a></li>
+    <li><a href="#cpd-pifm">CPD-PIFM <span class="link-note">· arXiv</span></a></li>
+    <li><a href="#occupation-translator">Occupation Translator <span class="link-note">· in preparation</span></a></li>
   </ul>
 </nav>
 
@@ -35,13 +35,17 @@ Reconstructing a graph from partial observations requires both local evidence an
 Working with Dr. Nicolas Zilberstein and Prof. Santiago Segarra, I developed the research codebase and led experiments, analysis, figure preparation, and writing for the paper, on which I am the first author.
 
 <nav class="paper-actions" aria-label="PIFM links">
+  {% include website-button.liquid paper="pifm" %}
   <a href="https://openreview.net/forum?id=9sEWrLXGPp">Paper</a>
-  <a href="https://hc-sgw.github.io/pifm-page/">Project page</a>
   <a href="https://openreview.net/pdf?id=9sEWrLXGPp">PDF</a>
   <a href="https://arxiv.org/abs/2601.22107">arXiv</a>
   <a href="https://github.com/HC-SGW/PIFM">Code</a>
-  <a href="{{ '/publications/#chen2026pifm' | relative_url }}">Cite</a>
 </nav>
+
+<details class="bibtex-block">
+<summary>BibTeX</summary>
+{% bibliography --template bibtex-only --query @*[key=chen2026pifm] %}
+</details>
 
 ---
 
@@ -65,6 +69,7 @@ The method preserves PIFM's permutation equivariance, provides a bound on expect
 </details>
 
 <nav class="paper-actions" aria-label="CPD-PIFM links">
+  {% include website-button.liquid paper="cpd-pifm" %}
   <a href="https://arxiv.org/abs/2609.32980">Paper</a>
   <a href="https://arxiv.org/pdf/2609.32980">PDF</a>
 </nav>
@@ -93,5 +98,7 @@ On the O\*NET 2017-to-2024 revision, every listed successor ranks within the top
 </details>
 
 <nav class="paper-actions" aria-label="Occupation Translator links">
-  <a href="https://mrhoggboss.github.io/occupation-translator/">Project page</a>
+  {% include website-button.liquid paper="occupation-translator" %}
 </nav>
+
+<script defer src="{{ '/assets/js/copy-bibtex.js' | relative_url | bust_file_cache }}"></script>

@@ -1,0 +1,5 @@
+# External project websites, keyed by paper. Read by _includes/website-button.liquid
+# (homepage and Research page) and by the CV page (cv.yml publications `website:` key).
+pifm: https://hc-sgw.github.io/pifm-page/
+cpd-pifm: https://hc-sgw.github.io/cpd-pifm-page/
+occupation-translator: https://mrhoggboss.github.io/occupation-translator/

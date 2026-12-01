@@ -1,0 +1,68 @@
+{%- comment -%}
+  Pictogram strip of what the Cerberus rover is meant to do, drawn as inline SVG.
+  Colours come from classes in assets/css/site.css (.rover-story). Keep blank lines
+  out of this file so kramdown leaves the markup alone.
+  Usage: {% include cerberus-story.liquid %}
+{%- endcomment -%}
+{%- capture rs_rover -%}
+<rect class="rs-f-bg rs-ink" x="9" y="12" width="38" height="9" rx="2"/><rect class="rs-f-bg rs-ink" x="24" y="3" width="10" height="9" rx="1.5"/><circle class="rs-f-ink" cx="31" cy="7.5" r="2"/><rect class="rs-f-ink" x="3" y="21" width="50" height="9" rx="2"/><circle class="rs-f-bg" cx="13" cy="31" r="10.5"/><circle class="rs-f-bg" cx="43" cy="31" r="10.5"/><circle class="rs-f-ink" cx="13" cy="31" r="9"/><circle class="rs-f-ink" cx="43" cy="31" r="9"/><circle class="rs-knobs" cx="13" cy="31" r="9"/><circle class="rs-knobs" cx="43" cy="31" r="9"/><circle class="rs-f-bg" cx="13" cy="31" r="2.5"/><circle class="rs-f-bg" cx="43" cy="31" r="2.5"/>
+{%- endcapture -%}
+<figure
+  class="research-figure rover-story"
+  aria-label="What the rover is meant to do: patrol at night, detect a person, alert the operator with a video clip, and let the operator drive it, returning to a dock for a battery swap before patrolling again."
+>
+  <ol class="rover-story-steps">
+    <li class="rover-story-step">
+      <svg viewBox="0 0 140 100" aria-hidden="true" focusable="false">
+        <circle class="rs-f-mute" cx="126" cy="12" r="6.5"/><circle class="rs-f-bg" cx="130" cy="8.5" r="5.5"/>
+        <path class="rs-mute" d="M106 4v8M102 8h8"/><circle class="rs-f-mute" cx="116" cy="20" r="1.2"/>
+        <g transform="translate(-2 -4)"><path class="rs-mute" d="M6 46V31a3 3 0 0 1 3-3h29a3 3 0 0 1 3 3v4h3l4 6v5z"/><rect class="rs-mute" x="11" y="33" width="9" height="6" rx="1"/><path class="rs-mute" d="M41 38h2.5l2.5 3.5H41z"/><circle class="rs-f-bg rs-mute" cx="14" cy="47" r="4"/><circle class="rs-f-bg rs-mute" cx="38" cy="47" r="4"/></g>
+        <g transform="translate(14 -4)"><path class="rs-mute" d="M60 46V38a6 6 0 0 1 6-6h24a5 5 0 0 1 5 5v9zM95 43h6"/><rect class="rs-mute" x="65" y="36" width="9" height="5" rx="1"/><rect class="rs-mute" x="82" y="37" width="6" height="9" rx="1"/><circle class="rs-f-bg rs-mute" cx="76" cy="47" r="4"/></g>
+        <path class="rs-mute rs-dots" d="M4 92H124"/><path class="rs-mute" d="M127 88l4 4-4 4"/>
+        <g transform="translate(44 48)">{{ rs_rover }}</g>
+      </svg>
+      <strong>Patrol</strong>
+      <span>on its own, at night</span>
+    </li>
+    <li class="rover-story-step">
+      <svg viewBox="0 0 140 100" aria-hidden="true" focusable="false">
+        <rect class="rs-f-rule" x="14" y="4" width="112" height="92" rx="10"/>
+        <path class="rs-ink" d="M22 20v-8h8M110 12h8v8M118 80v8h-8M30 88h-8v-8"/>
+        <circle class="rs-f-ink" cx="70" cy="27" r="6.5"/><rect class="rs-f-ink" x="61" y="36" width="18" height="24" rx="6"/><rect class="rs-f-ink" x="54.5" y="37" width="5" height="21" rx="2.5"/><rect class="rs-f-ink" x="80.5" y="37" width="5" height="21" rx="2.5"/><rect class="rs-f-ink" x="62" y="56" width="7.5" height="28" rx="3"/><rect class="rs-f-ink" x="70.5" y="56" width="7.5" height="28" rx="3"/>
+        <rect class="rs-acc" x="48" y="15" width="44" height="75" rx="2"/><rect class="rs-f-acc" x="47" y="8" width="20" height="7" rx="1"/>
+      </svg>
+      <strong>Detect a person</strong>
+      <span>with its onboard camera</span>
+    </li>
+    <li class="rover-story-step">
+      <svg viewBox="0 0 140 100" aria-hidden="true" focusable="false">
+        <path class="rs-mute" d="M39 40q-4 10 0 20M33 35q-6 15 0 30M101 40q4 10 0 20M107 35q6 15 0 30"/>
+        <rect class="rs-f-ink" x="48" y="4" width="44" height="92" rx="7"/><rect class="rs-f-bg" x="51.5" y="12" width="37" height="76" rx="3"/>
+        <rect class="rs-f-rule" x="54.5" y="16" width="31" height="16" rx="3"/><circle class="rs-f-acc" cx="60.5" cy="24" r="3"/><path class="rs-mute" d="M66 21h15M66 27h10"/>
+        <rect class="rs-f-rule" x="54.5" y="37" width="31" height="24" rx="3"/><path class="rs-f-ink" d="M67 43.5v11l9-5.5z"/>
+        <path class="rs-mute" d="M56 68h28M56 74h20"/>
+      </svg>
+      <strong>Alert the operator</strong>
+      <span>with a short video clip</span>
+    </li>
+    <li class="rover-story-step">
+      <svg viewBox="0 0 140 100" aria-hidden="true" focusable="false">
+        <rect class="rs-f-ink" x="3" y="42" width="50" height="34" rx="4"/><rect class="rs-f-bg" x="6.5" y="45.5" width="43" height="27" rx="1.5"/><rect class="rs-f-ink" x="0" y="76" width="56" height="4.5" rx="2.25"/>
+        <rect class="rs-f-acc" x="24" y="47.5" width="8" height="7.5" rx="1.5"/><path class="rs-bg" d="M25.8 52.6l2.2-2.2 2.2 2.2"/>
+        <rect class="rs-mute" x="24" y="63" width="8" height="7.5" rx="1.5"/><rect class="rs-mute" x="14.5" y="55.5" width="8" height="7" rx="1.5"/><rect class="rs-mute" x="33.5" y="55.5" width="8" height="7" rx="1.5"/>
+        <path class="rs-mute rs-dots" d="M34 36Q68 4 104 34"/><path class="rs-mute" d="M99.5 31.5l5 3.5 0.5-6"/>
+        <g transform="translate(82 40)">{{ rs_rover }}</g>
+      </svg>
+      <strong>Operator takes over</strong>
+      <span>drives it from a phone or laptop</span>
+    </li>
+  </ol>
+  <div class="rover-story-return">
+    <svg viewBox="0 0 72 36" aria-hidden="true" focusable="false">
+      <path class="rs-ink" d="M4 34V14L24 4l20 10v20"/><rect class="rs-ink" x="14" y="19" width="18" height="11" rx="2"/><rect class="rs-f-ink" x="32" y="22.5" width="2.5" height="4" rx="1"/><rect class="rs-f-acc" x="16.5" y="21.5" width="8" height="6" rx="1"/>
+      <path class="rs-mute" d="M52 16a8 8 0 0 1 14 1M66 17l0.5-4.5M66 17l-4.5-0.5M66 24a8 8 0 0 1-14-1M52 23l-0.5 4.5M52 23l4.5 0.5"/>
+    </svg>
+    <span>returns to a dock that swaps its battery, then patrols again</span>
+  </div>
+  <figcaption>What the rover is meant to do. Autonomous patrol and the dock are still being tested.</figcaption>
+</figure>

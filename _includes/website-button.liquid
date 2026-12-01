@@ -1,0 +1,8 @@
+{%- comment -%}
+  Renders a filled "Project website" button from _data/websites.yml; renders nothing when the URL is blank.
+  Usage: {% include website-button.liquid paper="pifm" %}
+{%- endcomment -%}
+{%- assign website_url = site.data.websites[include.paper] | strip -%}
+{%- if website_url != '' -%}
+  <a class="website-button" href="{{ website_url }}">Project website <span aria-hidden="true">↗</span></a>
+{%- endif -%}

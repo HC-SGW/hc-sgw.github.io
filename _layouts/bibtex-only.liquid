@@ -1,0 +1,9 @@
+---
+---
+{%- comment -%}
+  jekyll-scholar entry template that prints only the BibTeX record.
+  Usage: {% bibliography --template bibtex-only --query @*[key=chen2026pifm] %}
+{%- endcomment -%}
+{% highlight bibtex %}
+{{- entry.bibtex | hideCustomBibtex -}}
+{% endhighlight %}
