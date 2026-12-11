@@ -312,38 +312,102 @@ a.website-button:focus-visible {
   padding-top: 2.25rem;
   border-top: 1px solid var(--site-rule);
 }
+/* Section labels stay small and grey so the paper titles below are the strongest text. */
 .home-page .home-section h2 {
-  margin: 0 0 1.75rem;
-  font-size: 1.35rem;
-  font-weight: 500;
+  margin: 0 0 1.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--site-muted);
 }
+/* Homepage entries: venue, year and status in a left rail; title and details on the right. */
 .paper-list {
   margin: 0;
   padding: 0;
   list-style: none;
 }
+.paper-list > li {
+  display: grid;
+  grid-template-columns: 6.25rem minmax(0, 1fr);
+  column-gap: 1.5rem;
+}
 .paper-list > li + li {
   margin-top: 2.25rem;
 }
-.home-page .paper-list h3 {
-  margin: 0 0 0.4rem;
-  font-size: 1.125rem;
-  font-weight: 500;
+.paper-list .paper-rail {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding-top: 0.3rem;
+  font-size: 0.8125rem;
   line-height: 1.45;
+}
+/* The theme colours every span with the body text colour, so each rail part names its own. */
+.paper-rail .rail-year,
+.paper-rail .rail-status {
+  color: var(--site-muted);
+}
+.paper-rail .rail-venue {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--global-text-color);
+  text-decoration: none;
+  cursor: inherit;
+}
+.paper-rail .rail-venue.is-published {
+  color: var(--site-accent);
+}
+.home-page .paper-list h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.012em;
+  text-wrap: balance;
 }
 .paper-list h3 a {
   color: var(--global-text-color);
+}
+.paper-list h3 a:hover {
+  color: var(--site-accent);
 }
 .paper-list p {
   margin: 0 0 0.4rem;
   font-size: 0.9375rem;
 }
+/* Authors stay links but read as grey text, leaving the accent colour to the actions. */
+.paper-list .paper-authors {
+  margin: 0 0 0.45rem;
+}
+.paper-list .paper-authors a {
+  color: var(--site-muted);
+  text-decoration-color: var(--site-rule);
+}
+.paper-list .paper-authors a:hover {
+  color: var(--site-accent);
+  text-decoration-color: currentColor;
+}
+.paper-list .paper-authors .author-self {
+  color: var(--global-text-color);
+  text-decoration: none;
+}
 .paper-list .paper-summary {
-  margin-top: 0.6rem;
+  margin-top: 0.55rem;
   line-height: 1.65;
 }
 .paper-list .publication-links {
-  margin-top: 0.15rem;
+  margin-top: 0.3rem;
+}
+/* On the homepage the website button is outlined, so it does not outweigh the title above it. */
+.paper-list .publication-links a.website-button {
+  background: transparent;
+  color: var(--site-accent);
+}
+.paper-list .publication-links a.website-button:hover,
+.paper-list .publication-links a.website-button:focus-visible {
+  background: var(--site-accent);
+  color: var(--global-bg-color);
 }
 /* BibTeX disclosure on the Research page. */
 .bibtex-block .bibliography {
@@ -583,6 +647,15 @@ footer.sticky-bottom {
   .profile-links,
   .publication-links {
     column-gap: 1.25rem;
+  }
+  .paper-list > li {
+    display: block;
+  }
+  .paper-list .paper-rail {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 0.5rem;
+    padding: 0 0 0.35rem;
   }
 }
 @media (prefers-reduced-motion: reduce) {
