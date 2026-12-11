@@ -73,6 +73,7 @@ nav_order: 3
         <p>{{ entry.title }}</p>
         {% if entry.authors %}<p>{{ entry.authors }}</p>{% endif %}
         <p class="cv-affiliation">{{ entry.event }}</p>
+        {% if entry.file %}<nav class="publication-links" aria-label="{{ entry.file_label }} for {{ entry.title }}"><a href="{{ entry.file | relative_url }}">{{ entry.file_label }} <span class="link-note">(PDF)</span></a></nav>{% endif %}
       </div>
       {% endfor %}
     </section>

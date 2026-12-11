@@ -47,11 +47,15 @@ cv:
     - title: Prior-Informed Flow Matching for Graph Reconstruction
       event: Gulf Coast Undergraduate Research Symposium (GCURS), Rice University
       format: Oral presentation
+      file: /assets/pdf/PIFM_GCURS_2025_slides.pdf
+      file_label: Slides
       date: October 18, 2025
     - title: "The Occupation Translator: Task-Based Alignment of Occupational Taxonomies Across Revisions"
       authors: Harvey Chen, Yifan Xu, Isabella Loaiza, and César A. Uribe
       event: Texas Colloquium on Distributed Learning (TL;DR 2026), Rice University
       format: Poster presentation
+      file: /assets/pdf/Occupation_Translator_TLDR_2026_poster.pdf
+      file_label: Poster
       date: October 8–9, 2026
   teaching:
     institution: Rice University, Electrical and Computer Engineering
