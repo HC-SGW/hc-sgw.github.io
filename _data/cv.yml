@@ -20,7 +20,7 @@ cv:
       date: May 2025–present
       highlights:
         - Developed PIFM for graph reconstruction, maintained its PyTorch codebase, and led experiments, analysis, figures, and writing for a first-author paper published in TMLR.
-        - Developed constraint-aware PIFM with primal–dual guidance during inference (arXiv preprint).
+        - Developed constraint-aware PIFM with primal–dual guidance during inference (arXiv preprint; under review at ICASSP 2027).
     - role: Undergraduate Researcher
       institution: Rice University
       program: Undergraduate Summer Research Program in Technology and Responsibility
@@ -39,7 +39,7 @@ cv:
       website: pifm
     - title: Feasible Flow Matching for Graph Reconstruction via Within-Sampling Primal-Dual Guidance
       authors: Harvey Chen, Nicolas Zilberstein, Santiago Paternain, and Santiago Segarra
-      venue: arXiv preprint arXiv:2609.32980
+      venue: arXiv preprint arXiv:2609.32980, 2026. Under review at ICASSP 2027.
       url: https://arxiv.org/abs/2609.32980
       summary: /research/#cpd-pifm
       website: cpd-pifm
@@ -48,6 +48,11 @@ cv:
       event: Gulf Coast Undergraduate Research Symposium (GCURS), Rice University
       format: Oral presentation
       date: October 18, 2025
+    - title: "The Occupation Translator: Task-Based Alignment of Occupational Taxonomies Across Revisions"
+      authors: Harvey Chen, Yifan Xu, Isabella Loaiza, and César A. Uribe
+      event: Texas Colloquium on Distributed Learning (TL;DR 2026), Rice University
+      format: Poster presentation
+      date: October 8–9, 2026
   teaching:
     institution: Rice University, Electrical and Computer Engineering
     role: Teaching Assistant
@@ -62,12 +67,12 @@ cv:
         title: "Machine Learning: Concepts and Techniques"
         term: Spring 2026
   awards:
-    - title: Louise J. Walsh Scholarship
+    - title: Louis J. Walsh Merit Award
       institution: Rice School of Engineering
       date: 2025–2026
     - title: President's Honor Roll
       institution: Rice University
-      date: Fall 2023; Spring 2025
+      date: Fall 2023; Spring 2025; Spring 2026
     - title: IEEE–Eta Kappa Nu
       institution: Theta Rho Chapter · Engineering honor society
       date: Inducted 2026

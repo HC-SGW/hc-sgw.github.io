@@ -21,7 +21,7 @@ I'm Harvey, an Electrical and Computer Engineering undergraduate at Rice Univers
 I work with [Prof. Santiago Segarra](https://scholar.google.com/citations?user=O1aSMXQAAAAJ&hl=en) on generative methods for graph reconstruction and [Prof. César A. Uribe](https://scholar.google.com/citations?user=b_uG-kEAAAAJ&hl=en) on task-based alignment of occupational taxonomies.
 
 <aside class="phd-note" aria-label="PhD opportunities" markdown="1">
-**Seeking PhD opportunities for Fall 2027.** My research interests include generative modeling, flow matching, and diffusion models. Please reach out to me at [hc80@rice.edu](mailto:hc80@rice.edu).
+**Seeking PhD opportunities for Fall 2027.** My research interests include inverse problems, generative modeling, flow matching, and diffusion models, which I currently study through graph reconstruction. Please reach out to me at [hc80@rice.edu](mailto:hc80@rice.edu).
 </aside>
 
 <nav class="profile-links" aria-label="Professional profiles">
@@ -50,7 +50,7 @@ I work with [Prof. Santiago Segarra](https://scholar.google.com/citations?user=O
       </div>
     </li>
     <li>
-      <p class="paper-rail"><span class="rail-venue">arXiv</span> <span class="rail-year">2026</span> <span class="rail-status">Preprint</span></p>
+      <p class="paper-rail"><span class="rail-venue">arXiv</span> <span class="rail-year">2026</span> <span class="rail-status">Under review at ICASSP 2027</span></p>
       <div class="paper-body">
         <h3><a href="https://arxiv.org/abs/2609.32980">Feasible Flow Matching for Graph Reconstruction via Within-Sampling Primal-Dual Guidance</a></h3>
         {% include author-list.liquid authors="chen,zilberstein,paternain,segarra" %}
@@ -63,7 +63,7 @@ I work with [Prof. Santiago Segarra](https://scholar.google.com/citations?user=O
       </div>
     </li>
     <li>
-      <p class="paper-rail"><abbr class="rail-venue" title="In preparation">In prep.</abbr></p>
+      <p class="paper-rail"><abbr class="rail-venue" title="In preparation">In prep.</abbr> <span class="rail-status">TL;DR 2026 poster</span></p>
       <div class="paper-body">
         <h3><a href="{{ '/research/#occupation-translator' | relative_url }}">Translating Occupations Across Taxonomies With Inspectable Task Correspondences</a></h3>
         {% include author-list.liquid authors="chen,xu,loaiza,uribe" %}

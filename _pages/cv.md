@@ -71,6 +71,7 @@ nav_order: 3
       <div class="cv-entry">
         <div class="cv-entry-heading"><h3>{{ entry.format }}</h3><span class="cv-date">{{ entry.date }}</span></div>
         <p>{{ entry.title }}</p>
+        {% if entry.authors %}<p>{{ entry.authors }}</p>{% endif %}
         <p class="cv-affiliation">{{ entry.event }}</p>
       </div>
       {% endfor %}

@@ -2,12 +2,12 @@
 layout: page
 title: Research
 permalink: /research/
-description: Generative modeling, graph reconstruction, and task-based alignment.
+description: Inverse problems, generative modeling, graph reconstruction, and task-based alignment.
 nav: true
 nav_order: 1
 ---
 
-My research interests center on generative modeling, particularly flow matching and diffusion models. My current work explores graph reconstruction from partial observations, incorporating structural constraints during sampling, and task-based comparisons across occupational taxonomies.
+My research interests center on inverse problems and generative modeling, particularly flow matching and diffusion models. My current work treats graph reconstruction from partial observations as an inverse problem and incorporates structural constraints during sampling. I also work on task-based comparisons across occupational taxonomies.
 
 {% capture publication_count %}{% bibliography_count %}{% endcapture %}
 {%- assign publication_count = publication_count | strip -%}
@@ -15,7 +15,7 @@ My research interests center on generative modeling, particularly flow matching 
   <p class="research-count"><strong>{{ publication_count }}</strong> {% if publication_count == '1' %}publication{% else %}publications{% endif %} · <strong>1</strong> preprint · <strong>1</strong> paper in preparation</p>
   <ul class="jump-links">
     <li><a href="#pifm">PIFM <span class="link-note">· TMLR 2026</span></a></li>
-    <li><a href="#cpd-pifm">CPD-PIFM <span class="link-note">· arXiv</span></a></li>
+    <li><a href="#cpd-pifm">CPD-PIFM <span class="link-note">· under review, ICASSP 2027</span></a></li>
     <li><a href="#occupation-translator">Occupation Translator <span class="link-note">· in preparation</span></a></li>
   </ul>
 </nav>
@@ -52,7 +52,7 @@ Working with Dr. Nicolas Zilberstein and Prof. Santiago Segarra, I developed the
 ## Feasible Flow Matching for Graph Reconstruction via Within-Sampling Primal-Dual Guidance {#cpd-pifm}
 
 {% include author-list.liquid authors="chen,zilberstein,paternain,segarra" %}
-<p class="paper-meta"><span class="paper-status">Preprint</span> CPD-PIFM · arXiv</p>
+<p class="paper-meta"><span class="paper-status">Preprint</span> CPD-PIFM · arXiv · under review at ICASSP 2027</p>
 
 <figure class="research-figure">
   <img src="{{ '/assets/img/cpd-pifm-overview.png' | relative_url }}" alt="CPD-PIFM initializes missing graph entries from a prior and noise, then combines pretrained PIFM velocity with adaptive constraint guidance. Each step predicts an endpoint, evaluates constraint slack, and updates constraint weights. Observed entries and model weights remain fixed." width="2088" height="1152" loading="lazy" decoding="async">
@@ -79,7 +79,7 @@ The method preserves PIFM's permutation equivariance, provides a bound on expect
 ## Translating Occupations Across Taxonomies With Inspectable Task Correspondences {#occupation-translator}
 
 {% include author-list.liquid authors="chen,xu,loaiza,uribe" %}
-<p class="paper-meta"><span class="paper-status">In preparation</span> Occupation Translator</p>
+<p class="paper-meta"><span class="paper-status">In preparation</span> Occupation Translator · poster at TL;DR 2026</p>
 
 <figure class="research-figure">
   <img src="{{ '/assets/img/occupation-translator-overview.png' | relative_url }}" alt="Top, a toy example: every source occupation is compared with every candidate occupation; their task statements are embedded, an exact optimal transport plan moves task weight from a source to a candidate at the least total cost, with an optional network term (FGW) tested as a control; candidates are ranked by plan cost. Bottom, real O*NET data: of 37 task statements for Web Developers in 2017, 27 are kept word for word in the 29 statements of 2024, and the transport plan spreads one statement without a copy across several 2024 statements. Among 919 candidates, the lowest costs are Web Developers (0.217), Web and Digital Interface Designers (0.372), and Web Administrators (0.816); the first two are listed by the official crosswalk." width="2164" height="1200" loading="lazy" decoding="async">

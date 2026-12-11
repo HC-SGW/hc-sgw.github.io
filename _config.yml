@@ -7,7 +7,7 @@ description: Harvey Chen's research and CV. Undergraduate at Rice University.
 footer_text:
   Powered by <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/alshedivat/al-folio">al-folio</a>. Hosted on <a href="https://pages.github.com/">GitHub
   Pages</a>.
-keywords: Haoming Chen, Harvey Chen, Rice University, generative modeling, flow matching, diffusion models, graph reconstruction
+keywords: Haoming Chen, Harvey Chen, Rice University, inverse problems, generative modeling, flow matching, diffusion models, graph reconstruction
 lang: en
 icon: favicon.svg
 apple_touch_icon: favicon.png
